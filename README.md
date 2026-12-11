@@ -28,6 +28,7 @@ This folder is a dedicated repository for game assets (JPEG renders, PNG samples
 - Prefix item assets with category: `weapon-sword.png`, `consumable-potion.png`.
 - Tilesets: `overworld-grass-01.png`, `interior-wall-stone.png`.
 - UI icons: `icon-heart.png`, `icon-bag.png`.
+- Character reference renders use one extension throughout (`characters/` are all `.jpeg`); do not mix `.jpg` and `.jpeg`.
 
 ## Next steps
 
