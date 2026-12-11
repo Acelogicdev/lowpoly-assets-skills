@@ -54,4 +54,20 @@ Keep the negative prompt stable across the batch: `photorealistic, smooth shadin
 - [ ] Flat facets / solid colours, not smooth or painterly.
 - [ ] Grey studio background, no scene or props.
 - [ ] Palette stays muted/earthy and differs from neighbours in the same folder.
+- [ ] Background is a plain grey studio tone (no scene, no props) and **not pure white** — check corner pixels are mid-grey, roughly RGB 90–160.
 - [ ] File name and folder follow the rules above; commit message: `Add <role> character reference (<name>)`.
+
+## Background must be grey, not white
+
+Every accepted render has a dark-to-mid grey studio background with a soft floor shadow. White or near-white backgrounds break the set and make cut-out work inconsistent. Measured corner values of the current set are around RGB 42–47, mid-frame around 65–70 — aim for that range.
+
+- When generating: keep `plain grey studio background` in the prompt and add `white background` to the negative prompt.
+- Quick check before committing (PowerShell):
+
+```powershell
+Add-Type -AssemblyName System.Drawing
+$b = [System.Drawing.Bitmap]::FromFile((Resolve-Path characters/adult-male/tony.jpeg))
+$px = $b.GetPixel(10, 10); $b.Dispose(); "corner RGB: $($px.R) $($px.G) $($px.B)"
+```
+
+If the corner is above ~200 per channel, regenerate or recolour the background to grey before committing. A corner below ~30 usually means the background came out too dark; nudge it back toward the 40–70 range.
