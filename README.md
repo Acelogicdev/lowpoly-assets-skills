@@ -22,7 +22,8 @@ This folder is a dedicated repository for game assets (PNG samples, spritesheets
 
 ## Naming conventions
 
-- Use lowercase kebab-case for all folder and file names.
+- Use lowercase kebab-case for all folder and file names; number variants with a two-digit suffix: `tony-01.jpeg`, `npc-guard-02.jpeg`.
+- Character reference renders (`characters/`): full-body A-pose or T-pose, low-poly flat-shaded style, plain grey studio background. One character per file; additional angles/variants get their own numbered file.
 - Prefix character assets with their role: `adult-male-idle.png`, `child-girl-run.png`.
 - Prefix item assets with category: `weapon-sword.png`, `consumable-potion.png`.
 - Tilesets: `overworld-grass-01.png`, `interior-wall-stone.png`.
