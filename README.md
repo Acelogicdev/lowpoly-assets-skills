@@ -1,6 +1,6 @@
 # Assets folder
 
-This folder is a dedicated repository for game assets (PNG samples, spritesheets, tilesets, etc.). It's organized by category and can be extended with skills later to automate asset creation.
+This folder is a dedicated repository for game assets (JPEG renders, PNG samples, spritesheets, tilesets, etc.). It's organized by category and can be extended with skills later to automate asset creation.
 
 ## Structure overview
 
@@ -31,7 +31,5 @@ This folder is a dedicated repository for game assets (PNG samples, spritesheets
 
 ## Next steps
 
-1. Drop PNG samples into the appropriate category folders.
-2. Tag or document each asset with a short description in sibling `.json` metadata files if needed.
-3. Agent skills live in `.agents/skills/` (e.g. `lowpoly-character-refs` for character renders). Define more later to auto-generate variants (e.g., palette swaps, size variations).
-4. Keep an eye on file sizes; compress large spritesheets when possible.
+- Full-body character renders: `.jpeg` (as already in `characters/`). Use `.png` for spritesheets, tilesets, UI icons, and anything needing transparency.
+- Keep an eye on file sizes; compress large spritesheets when possible.

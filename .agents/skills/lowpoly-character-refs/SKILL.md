@@ -5,7 +5,7 @@ description: Generate or place low-poly character reference renders in this asse
 
 # Low-poly Character Reference Renders
 
-This repo stores **2D reference images only** (PNG/JPEG), not 3D models. `characters/` holds one full-body render per character, used later as the target look for modelling and palette work.
+This repo stores **2D reference images only** (JPEG/PNG), not 3D models. `characters/` holds one full-body render per character, used later as the target look for modelling and palette work. All existing character renders are `.jpeg`; keep that format unless transparency is required.
 
 ## House style (match it exactly)
 
