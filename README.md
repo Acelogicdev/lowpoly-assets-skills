@@ -1,0 +1,36 @@
+# Assets folder
+
+This folder is a dedicated repository for game assets (PNG samples, spritesheets, tilesets, etc.). It's organized by category and can be extended with skills later to automate asset creation.
+
+## Structure overview
+
+- `characters/` – humanoid characters: adult male/female, children, toddlers, elderly, NPCs
+- `creatures/` – pets, wild creatures, boss monsters
+- `items/` – weapons, shields, consumables, materials, treasure, tools, accessories
+- `worlds/` – terrain tiles/props/decorations, vegetation, buildings, furniture, props
+- `environments/` – skies, water, weather effects
+- `ui/` – icons (items, status, actions), buttons, fonts, HUD, menus
+- `fx/` – particles, magic, impacts, environmental effects
+- `audio/` – SFX (UI, combat, world) and music (BGM, ambience)
+- `animations/` – idle, walk, run, attack, hurt, death, interaction clips
+- `materials/` – textures, palettes, shader graphs
+- `tilesets/` – overworld, interior, caves, water tile collections
+- `vfx/` – spritesheets and trails for visual effects
+- `concepts/` – concept art references for characters, worlds, items, palettes
+- `reference/` – sample files and moodboards
+- `templates/` – sprite grids, tile rules, pixel standards
+
+## Naming conventions
+
+- Use lowercase kebab-case for all folder and file names.
+- Prefix character assets with their role: `adult-male-idle.png`, `child-girl-run.png`.
+- Prefix item assets with category: `weapon-sword.png`, `consumable-potion.png`.
+- Tilesets: `overworld-grass-01.png`, `interior-wall-stone.png`.
+- UI icons: `icon-heart.png`, `icon-bag.png`.
+
+## Next steps
+
+1. Drop PNG samples into the appropriate category folders.
+2. Tag or document each asset with a short description in sibling `.json` metadata files if needed.
+3. Define skills later to auto-generate variants (e.g., palette swaps, size variations).
+4. Keep an eye on file sizes; compress large spritesheets when possible.
