@@ -33,5 +33,5 @@ This folder is a dedicated repository for game assets (PNG samples, spritesheets
 
 1. Drop PNG samples into the appropriate category folders.
 2. Tag or document each asset with a short description in sibling `.json` metadata files if needed.
-3. Define skills later to auto-generate variants (e.g., palette swaps, size variations).
+3. Agent skills live in `.agents/skills/` (e.g. `lowpoly-character-refs` for character renders). Define more later to auto-generate variants (e.g., palette swaps, size variations).
 4. Keep an eye on file sizes; compress large spritesheets when possible.
