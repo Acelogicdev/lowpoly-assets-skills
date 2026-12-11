@@ -54,7 +54,7 @@ Keep the negative prompt stable across the batch: `photorealistic, smooth shadin
 - [ ] Flat facets / solid colours, not smooth or painterly.
 - [ ] Grey studio background, no scene or props.
 - [ ] Palette stays muted/earthy and differs from neighbours in the same folder.
-- [ ] Background is a plain grey studio tone (no scene, no props) and **not pure white** — check corner pixels are mid-grey, roughly RGB 90–160.
+- [ ] Background is **not pure white** — check corner pixels against the range in "Background must be grey, not white" below.
 - [ ] File format matches the folder's existing files: character renders are `.jpeg` (all current ones are). Never mix `.jpg`/`.jpeg`, and use `.png` only when transparency is required.
 - [ ] File name and folder follow the rules above; commit message: `Add <role> character reference (<name>)`.
 
