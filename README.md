@@ -32,5 +32,6 @@ This folder is a dedicated repository for game assets (JPEG renders, PNG samples
 
 ## Next steps
 
+- Agent skills live in `.agents/skills/`: `lowpoly-character-refs` (humanoid renders) and `lowpoly-asset-refs` (creatures, items, props, buildings, vegetation, vfx — mapped to the Thrones of Elyndra Roblox game's `assets/` slots).
 - Full-body character renders: `.jpeg` (as already in `characters/`). Use `.png` for spritesheets, tilesets, UI icons, and anything needing transparency.
 - Keep an eye on file sizes; compress large spritesheets when possible.
